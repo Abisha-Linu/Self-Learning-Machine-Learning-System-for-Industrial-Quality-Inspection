@@ -249,7 +249,3 @@ https://industrial-quality-inspection-bbp9gceam-parveensulthanaj.vercel.app/
 [14] Vercel, "Vercel documentation." [Online]. Available: https://vercel.com/docs
 
 [15] Render, "Render documentation." [Online]. Available: https://render.com/docs
-
-
-## License
-This project is licensed under the MIT License. See the LICENSE file for details.
