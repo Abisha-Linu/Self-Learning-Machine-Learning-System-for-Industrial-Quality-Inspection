@@ -3,6 +3,12 @@
 Self-Learning Machine Learning System for Industrial Quality Inspection
 
 An AI-powered industrial quality inspection application that uses machine learning and computer vision to automatically classify bottle images as Good, Defective, or Unknown, helping improve product quality control and reduce manual inspection effort.
+
+## Team members
+Ms. LAKSHANYA. N (212224230136 )
+Ms. ABISHA LINU. L  (212224040011)
+Ms. PARVEEN SULTHANA. J (212224040233)
+
 ## About
 
 The Self-Learning Machine Learning System for Industrial Quality Inspection is designed to automate the quality inspection process in industrial environments using a trained machine learning model.
@@ -242,11 +248,6 @@ https://industrial-quality-inspection-bbp9gceam-parveensulthanaj.vercel.app/
 
 [15] Render, "Render documentation." [Online]. Available: https://render.com/docs
 
-## Author
-Parveen Sulthana J
-
-B.E. Computer Science and Engineering
-Saveetha Engineering College
 
 ## License
 This project is licensed under the MIT License. See the LICENSE file for details.
