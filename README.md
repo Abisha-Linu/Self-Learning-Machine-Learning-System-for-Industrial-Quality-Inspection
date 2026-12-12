@@ -6,7 +6,9 @@ An AI-powered industrial quality inspection application that uses machine learni
 
 ## Team members
 Ms. LAKSHANYA. N (212224230136 )
+
 Ms. ABISHA LINU. L  (212224040011)
+
 Ms. PARVEEN SULTHANA. J (212224040233)
 
 ## About
